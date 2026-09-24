@@ -2,13 +2,14 @@
   --ink: #12151f;
   --muted: #5c6472;
   --paper: #f7f2ea;
-  --paper-strong: #fffaf1;
+  --on-ink: #fffaf1;
   --surface: rgba(255, 250, 241, 0.78);
   --surface-strong: rgba(255, 250, 241, 0.94);
   --copy: #303747;
   --chip-text: #293040;
   --header-bg: rgba(247, 242, 234, 0.78);
   --line: rgba(18, 21, 31, 0.14);
+  --chip-border: rgba(18, 21, 31, 0.14);
   --canvas-line: #12151f;
   --teal: #0b7a75;
   --blue: #2267c7;
@@ -25,14 +26,17 @@ body[data-theme="dark"] {
   --ink: #f8fafc;
   --muted: #aeb7c6;
   --paper: #050505;
-  --paper-strong: #ffffff;
+  --on-ink: #050505;
   --surface: rgba(18, 18, 18, 0.78);
   --surface-strong: rgba(255, 255, 255, 0.08);
   --copy: #d7dce5;
   --chip-text: #f8fafc;
   --header-bg: rgba(5, 5, 5, 0.78);
   --line: rgba(255, 255, 255, 0.17);
+  --chip-border: rgba(255, 255, 255, 0.26);
   --canvas-line: #ffffff;
+  --teal: #5eead4;
+  --coral: #ff9580;
   --shadow: 0 24px 70px rgba(0, 0, 0, 0.34);
 }
 
@@ -115,9 +119,9 @@ a {
   width: 2.55rem;
   height: 2.55rem;
   place-items: center;
-  border: 1px solid rgba(18, 21, 31, 0.2);
+  border: 1px solid var(--line);
   background: var(--ink);
-  color: var(--paper-strong);
+  color: var(--on-ink);
   font-size: 0.82rem;
   border-radius: 8px;
 }
@@ -349,7 +353,7 @@ body[data-theme="dark"] .hero-portrait img {
 
 .button-primary {
   background: var(--ink);
-  color: var(--paper-strong);
+  color: var(--on-ink);
 }
 
 .button-secondary {
@@ -487,7 +491,7 @@ body[data-theme="dark"] .project-featured {
 
 .project-meta span,
 .tool-cloud span {
-  border: 1px solid rgba(18, 21, 31, 0.14);
+  border: 1px solid var(--chip-border);
   border-radius: 999px;
   background: var(--surface);
   color: var(--chip-text);
@@ -579,6 +583,42 @@ h3 {
 .stack-detail {
   color: var(--muted);
   line-height: 1.5;
+}
+
+.credentials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 3rem);
+}
+
+.credential-group {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.credential-group h3 {
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+.credential-group p,
+.credential-group span,
+.credential-group li {
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.credential-group p {
+  margin-bottom: 0.25rem;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.credential-group ul {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding-left: 1.15rem;
 }
 
 .tool-cloud {
@@ -738,6 +778,7 @@ h3 {
   .project-grid,
   .timeline-item,
   .stack-layout,
+  .credentials-grid,
   .about-section {
     grid-template-columns: 1fr;
   }
