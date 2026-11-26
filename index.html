@@ -5,18 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="David Efe Erigbe is a backend engineer specializing in search relevance, high-traffic e-commerce systems, and AI coding agent evaluation."
+      content="David Efe Erigbe is a backend engineer in Lagos: marketplace search, B2B procurement integrations, observability and e-commerce systems in production."
     />
+    <meta name="theme-color" content="#f7f2ea" />
     <title>David Efe Erigbe | Backend Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=7" />
   </head>
   <body>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
     <header class="site-header" data-elevated="false">
       <a class="brand" href="#top" aria-label="David Erigbe home">
         <span class="brand-mark">DE</span>
@@ -26,378 +29,544 @@
         <a href="#work">Work</a>
         <a href="#experience">Experience</a>
         <a href="#stack">Stack</a>
-        <a href="#credentials">Credentials</a>
+        <a href="#credentials">Education</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
-      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle black and white theme">
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle dark theme">
         <span class="toggle-track" aria-hidden="true"><span class="toggle-thumb"></span></span>
-        <span class="toggle-text">Black</span>
+        <span class="toggle-text">Dark</span>
       </button>
     </header>
 
     <main id="top">
+      <!-- Hero -->
       <section class="hero" aria-labelledby="hero-title">
         <canvas id="hero-canvas" aria-hidden="true"></canvas>
         <div class="hero-shade" aria-hidden="true"></div>
         <div class="hero-inner">
           <div class="hero-copy-wrap reveal">
-            <p class="eyebrow">Backend Engineer &middot; Search relevance &middot; E-commerce systems</p>
-            <h1 id="hero-title">David Efe Erigbe builds backend systems that hold up in production.</h1>
+            <p class="eyebrow">David Efe Erigbe &middot; Backend Engineer &middot; Lagos, Nigeria</p>
+            <h1 id="hero-title">Backend systems that hold up in production.</h1>
             <p class="hero-copy">
-              I specialize in search relevance and high-traffic e-commerce systems, with experience
-              owning search, wallet, authentication, and observability services end to end. I also
-              evaluate AI coding agents on real production codebases.
+              3+ years building backend software, including two years full-time running production systems at Konga, one of Nigeria's largest
+              e-commerce marketplaces: search, B2B procurement integration, payments and
+              observability. I own services end to end, from API design and data modelling to
+              Kubernetes deployment and on-call.
             </p>
             <div class="hero-actions" aria-label="Primary actions">
               <a class="button button-primary" href="#work">View selected work</a>
-              <a class="button button-secondary" href="#contact">Start a conversation</a>
+              <a class="button button-secondary" href="assets/David_Efe_Erigbe_CV.pdf" download>Download CV</a>
             </div>
           </div>
 
           <figure class="hero-portrait reveal" data-tilt>
-            <img src="assets/david-efe-erigbe.png" alt="Portrait of David Efe Erigbe" />
+            <img src="assets/david-efe-erigbe.jpg" alt="Portrait of David Efe Erigbe" width="733" height="1100" />
             <figcaption>
-              <span>Lagos, Nigeria</span>
-              <strong>Search relevance, e-commerce infrastructure, and AI coding agent evaluation.</strong>
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="status-label">Now</span>
+              <strong>AI Software Engineer / Evaluator (Contract) at Outlier, evaluating frontier AI coding agents.</strong>
             </figcaption>
           </figure>
         </div>
       </section>
 
+      <!-- Impact numbers -->
       <section class="impact-strip" aria-label="Engineering impact">
         <div class="impact-item reveal">
-          <span>~$77K/year</span>
-          <p>Approximate annual search platform spend saved by rebuilding Konga search in-house.</p>
+          <span class="impact-value">~$<b data-count="77">77</b>K<small>/yr</small></span>
+          <p>Saved by rebuilding Konga marketplace search in-house on Typesense, replacing a vendor tool.</p>
         </div>
         <div class="impact-item reveal">
-          <span>New Relic replaced</span>
-          <p>Built Konga's log aggregator solo, replacing New Relic and its annual subscription cost.</p>
+          <span class="impact-value"><b data-count="1">1</b>M+<small>/day</small></span>
+          <p>Log events processed by the in-house observability platform that replaced New Relic.</p>
         </div>
         <div class="impact-item reveal">
-          <span>End-to-end</span>
-          <p>Architecture, implementation, deployment, and monitoring ownership.</p>
+          <span class="impact-value"><b data-count="15">15</b><small> systems</small></span>
+          <p>Backend systems consuming the shared Konga platform services I owned.</p>
+        </div>
+        <div class="impact-item reveal">
+          <span class="impact-value"><b data-count="3">3</b>+<small> yrs</small></span>
+          <p>Building software, including two years full-time on production e-commerce at Konga.</p>
         </div>
       </section>
 
-      <section class="snapshot" aria-label="Portfolio snapshot">
-        <div class="snapshot-item reveal">
-          <span class="snapshot-value">15+ systems</span>
-          <span class="snapshot-label">Backend systems consuming Konga shared platform services</span>
-        </div>
-        <div class="snapshot-item reveal">
-          <span class="snapshot-value">Search + automation</span>
-          <span class="snapshot-label">Typesense, rule management, Selenium Grid, CI/CD</span>
-        </div>
-        <div class="snapshot-item reveal">
-          <span class="snapshot-value">Reliability</span>
-          <span class="snapshot-label">APM, Fluentd, Elasticsearch, Kibana, Kubernetes, Helm</span>
-        </div>
-      </section>
-
+      <!-- Work -->
       <section id="work" class="section section-work" aria-labelledby="work-title">
         <div class="section-heading">
           <p class="eyebrow">Selected work</p>
-          <h2 id="work-title">Production work across search, B2B integration, automation, and operations.</h2>
+          <h2 id="work-title">Search, B2B integration, automation and operations.</h2>
         </div>
 
         <div class="project-grid">
-          <article class="project-card project-featured reveal" data-tilt>
-            <div class="project-meta">
-              <span>Node.js</span>
-              <span>TypeScript</span>
-              <span>Typesense</span>
+          <article class="project-card project-featured project-wide reveal" data-spotlight>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Konga</span>
+                <span>Node.js</span>
+                <span>TypeScript</span>
+                <span>Typesense</span>
+              </div>
+              <h3>Konga Search Platform</h3>
+              <p>
+                Rebuilt marketplace search in-house on Typesense, saving about US$77,000 a year. A
+                database-driven relevance rule engine lets merchandising teams tune results
+                directly, without an engineering ticket for every change.
+              </p>
+              <ul class="project-points">
+                <li>Boost/bury rules, exact-match priority and autocomplete.</li>
+                <li>Search analytics (query volume, zero-result rate, click-through) to find and fix failing queries.</li>
+                <li>Added voice and image search, plus B2B catalogue isolation by account.</li>
+              </ul>
             </div>
-            <h3>KSS Search Platform</h3>
-            <p>
-              Rebuilt marketplace search in-house on Typesense, saving approximately $77,000 per
-              year. A database-driven rules engine lets merchandising teams tune search relevance
-              directly, without an engineering ticket for every change.
-            </p>
-            <ul class="project-points">
-              <li>Built multi-query boost/bury rules, exact-match prioritization, and autocomplete.</li>
-              <li>Added query volume, zero-result, and click-through analytics to guide relevance work.</li>
-              <li>Extended search to voice and image input, with B2B catalogue isolation by account.</li>
-            </ul>
+            <div class="search-demo" aria-hidden="true">
+              <div class="search-box"><span class="search-icon"></span><span class="search-typed"></span><span class="caret"></span></div>
+              <ol class="search-results">
+                <li><span class="rule rule-boost">boost</span><span class="bar" style="--w: 92%"></span></li>
+                <li><span class="rule rule-exact">exact</span><span class="bar" style="--w: 78%"></span></li>
+                <li><span class="rule">match</span><span class="bar" style="--w: 64%"></span></li>
+                <li><span class="rule rule-bury">bury</span><span class="bar" style="--w: 30%"></span></li>
+              </ol>
+            </div>
           </article>
 
-          <article class="project-card reveal" data-tilt>
+          <article class="project-card project-wide project-lafarge reveal" data-spotlight>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Konga x Lafarge</span>
+                <span>SAP Ariba</span>
+                <span>cXML</span>
+                <span>Team lead</span>
+              </div>
+              <h3>Konga x Lafarge B2B Punchout</h3>
+              <p>
+                Led the team that connected Lafarge's SAP Ariba procurement system to the Konga
+                catalogue over cXML. Lafarge buyers shop Konga from inside Ariba, and their approved
+                orders land back on Konga as purchase orders.
+              </p>
+              <ul class="project-points">
+                <li>cXML punchout session handshake between Ariba and Konga.</li>
+                <li>Cart punch-out back to Ariba for the buyer's approval workflow.</li>
+                <li>Purchase-order placement on Konga once Ariba sends the order.</li>
+              </ul>
+            </div>
+            <ol class="punchout-flow" aria-label="Punchout flow">
+              <li>
+                <span class="flow-node">SAP Ariba</span>
+                <span class="flow-step">PunchOutSetupRequest</span>
+              </li>
+              <li>
+                <span class="flow-node flow-node-accent">Konga catalogue</span>
+                <span class="flow-step">Buyer shops, cart returned to Ariba</span>
+              </li>
+              <li>
+                <span class="flow-node">Ariba approval</span>
+                <span class="flow-step">OrderRequest over cXML</span>
+              </li>
+              <li>
+                <span class="flow-node flow-node-accent">Konga order</span>
+                <span class="flow-step">Purchase order placed</span>
+              </li>
+            </ol>
+          </article>
+
+          <article class="project-card reveal" data-tilt data-spotlight>
             <div class="project-meta">
-              <span>Kubernetes</span>
+              <span>Fluentd</span>
               <span>Elasticsearch</span>
               <span>Kibana</span>
+              <span>APM</span>
             </div>
-            <h3>Konga Observability and Log Aggregation</h3>
+            <h3>Observability and Log Aggregation</h3>
             <p>
-              Single-handedly built Konga's log aggregator to replace New Relic and its annual
-              subscription cost, with Fluentd shipping logs into Elasticsearch and Kibana. Also
-              delivered APM instrumentation and TLS expiry alerting for production visibility.
+              Architected Konga Group's in-house log aggregation and observability platform,
+              processing over 1 million log events a day. It replaced New Relic and its annual
+              subscription.
             </p>
             <ul class="project-points">
-              <li>Worked across APM, Fluentd, Elasticsearch, Kibana, and TLS alerting.</li>
-              <li>Updated Kubernetes ingress, Helm deployments, Dockerfiles, and resource settings.</li>
+              <li>Threshold-based alerting and TLS certificate expiry alerts.</li>
+              <li>Kubernetes ingress, Helm deployments, Dockerfiles and resource tuning.</li>
             </ul>
           </article>
 
-          <article class="project-card reveal" data-tilt>
+          <article class="project-card reveal" data-tilt data-spotlight>
             <div class="project-meta">
               <span>GitLab CI/CD</span>
               <span>Selenium Grid</span>
               <span>Helm</span>
             </div>
-            <h3>Konga.com and Hermes Automation</h3>
+            <h3>Automated Regression Testing</h3>
             <p>
-              Started and deployed automation projects for scheduled test execution and operational
-              notifications across commerce workflows.
+              Set up regression testing from scratch: GitLab pipelines, Selenium Grid on Kubernetes,
+              Helm charts and scheduled runs over critical user journeys before each release.
             </p>
             <ul class="project-points">
-              <li>Configured CI/CD, Selenium Grid, Helm, Kubernetes, and cron jobs.</li>
-              <li>Built Hermes email notification templates for automated workflow reporting.</li>
+              <li>Hermes email notification templates for automated run reporting.</li>
             </ul>
           </article>
 
-          <article class="project-card reveal" data-tilt>
+          <article class="project-card reveal" data-tilt data-spotlight>
             <div class="project-meta">
-              <span>B2B</span>
-              <span>Lead Developer</span>
+              <span>Magento</span>
+              <span>PHP</span>
+              <span>Auth</span>
+              <span>Payments</span>
             </div>
-            <h3>Konga x Lafarge B2B Integration</h3>
-            <p>Led development of the B2B integration between Konga and Lafarge.</p>
-          </article>
-
-          <article class="project-card reveal" data-tilt>
-            <div class="project-meta">
-              <span>Airflow</span>
-              <span>Production support</span>
-            </div>
-            <h3>Konga.com Production Operations</h3>
+            <h3>Konga.com Backend, Wallet and Auth</h3>
             <p>
-              Deployed Airflow in production and single-handedly resolved all production escalations
-              on Konga.com.
+              Sole backend developer for the Magento-based Konga.com storefront: new features, bug
+              fixes and same-day production fixes for customer escalations raised daily.
             </p>
+            <ul class="project-points">
+              <li>Wallet funding, history and requery flows, reconciled against the payment provider.</li>
+              <li>Hardened auth: account activation, reset-link invalidation, API key controls, closed an account-enumeration gap.</li>
+              <li>Backend for the Konga Group corporate site and HR portal with role-based access.</li>
+            </ul>
           </article>
 
-          <article class="project-card reveal" data-tilt>
+          <article class="project-card reveal" data-tilt data-spotlight>
             <div class="project-meta">
-              <span>Node.js</span>
-              <span>TypeScript</span>
+              <span>Next.js</span>
+              <span>Supabase</span>
+              <span>Three.js</span>
+              <span>Paystack</span>
+            </div>
+            <h3>
+              <a class="card-link" href="https://arlane.vercel.app" target="_blank" rel="noopener">
+                Arlane <span aria-hidden="true">&nearr;</span>
+              </a>
+            </h3>
+            <p>
+              Co-founder and CTO; built the platform single-handedly. Full-stack e-commerce for a
+              Lagos clothing brand, with an interactive 3D product studio and a role-based staff
+              workspace for inventory, orders and fulfilment.
+            </p>
+            <ul class="project-points">
+              <li>Transactional stock reservations in PostgreSQL.</li>
+              <li>Paystack checkout with signed-webhook verification and idempotent handling of late or duplicate payments.</li>
+              <li>Tests run the real migration in PGlite to check permissions, stock and payment amounts.</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal" data-tilt data-spotlight>
+            <div class="project-meta">
+              <span>Part-time contract</span>
+              <span>Bun</span>
               <span>PostgreSQL</span>
             </div>
             <h3>Afrab E-commerce Backend</h3>
             <p>
-              Designed and implemented backend architecture for authentication, orders, product
-              management, payments, logistics integrations, and customer workflows.
+              Designed and built the backend from scratch with Node.js, TypeScript, Bun and
+              Supabase/PostgreSQL, and led the full tech team across backend, frontend and mobile.
             </p>
             <ul class="project-points">
-              <li>Used Supabase/PostgreSQL for scalable storage and real-time product features.</li>
-              <li>Applied Redis caching strategies to improve scalability and response times.</li>
+              <li>Authentication, orders, products, payment and logistics integrations.</li>
+              <li>Webhook reconciliation and Redis caching.</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal" data-tilt data-spotlight>
+            <div class="project-meta">
+              <span>Outlier</span>
+              <span>AI evaluation</span>
+            </div>
+            <h3>Evaluating AI Coding Agents</h3>
+            <p>
+              Evaluate frontier AI coding agents on real bug-fix and refactoring tasks in production
+              open-source repositories, judging correctness, regression risk and maintainability.
+            </p>
+            <ul class="project-points">
+              <li>Benchmark tasks built from real GitHub commits, with reference patches and targeted tests.</li>
+              <li>Side-by-side model comparisons and evidence-based failure analyses.</li>
             </ul>
           </article>
         </div>
       </section>
 
+      <!-- Experience -->
       <section id="experience" class="section experience-section" aria-labelledby="experience-title">
         <div class="section-heading">
           <p class="eyebrow">Experience</p>
-          <h2 id="experience-title">Backend ownership in fast-moving product environments.</h2>
+          <h2 id="experience-title">Backend ownership in fast-moving product teams.</h2>
         </div>
 
-        <div class="timeline">
-          <article class="timeline-item reveal">
-            <div>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-head">
               <h3>Outlier</h3>
-              <p>AI Software Engineer / Evaluator (Contract) - Jul 2026 to Present - Remote</p>
+              <p class="role">AI Software Engineer / Evaluator</p>
+              <p class="when">
+                <span class="badge badge-contract">Contract</span>
+                Jul 2026 – Present &middot; Remote
+              </p>
             </div>
-            <p>
-              Evaluate AI coding agents on real refactoring and bug-fix work in open-source
-              repositories. Design benchmark tasks from GitHub commits, write reference patches and
-              targeted tests, compare model failure modes, and document technical evaluations.
-            </p>
-          </article>
+            <div class="timeline-body">
+              <p>
+                Evaluate frontier AI coding agents on real bug-fix and refactoring work. Design
+                benchmark tasks from GitHub commits, write reference patches and targeted tests, and
+                document failure analyses.
+              </p>
+            </div>
+          </li>
 
-          <article class="timeline-item reveal">
-            <div>
+          <li class="timeline-item timeline-primary reveal">
+            <div class="timeline-head">
               <h3>Konga Online Limited</h3>
-              <p>Backend Engineer - Oct 2024 to Jul 2026 - Lagos, Nigeria</p>
+              <p class="role">Backend Engineer</p>
+              <p class="when">
+                <span class="badge badge-full">Full-time</span>
+                Oct 2024 – Jul 2026 &middot; Lagos
+              </p>
             </div>
-            <p>
-              At a marketplace serving 130,000+ merchants and millions of buyers, served as sole
-              backend engineer for Konga Search Service and Konga Group BE, with shared platform
-              services consumed across 15+ systems. Led the Konga x Lafarge B2B integration,
-              rebuilt search, hardened authentication, shipped wallet funding and reconciliation
-              flows, deployed Airflow, and handled Konga.com production escalations.
-            </p>
-          </article>
-
-          <article class="timeline-item reveal">
-            <div>
-              <h3>Bluedotbook</h3>
-              <p>Backend Engineer - Jan 2026 to Apr 2026</p>
+            <div class="timeline-body">
+              <ul>
+                <li>Sole backend developer for the Magento (PHP) Konga.com storefront backend.</li>
+                <li>Technical lead on several backend services: reviewed and merged pull requests, led day-to-day production escalations.</li>
+                <li>Main contributor to the Konga Search Service and owner of shared platform services used by 15 backend systems.</li>
+                <li>
+                  Led the team that delivered the Konga x Lafarge B2B punchout, connecting Lafarge's
+                  SAP Ariba to the Konga catalogue over cXML.
+                </li>
+                <li>Rebuilt search (~US$77K/yr saved), built the log platform (1M+ events/day), regression automation, and wallet flows; deployed Airflow in production.</li>
+              </ul>
             </div>
-            <p>
-              Built backend services with Node.js, TypeScript, and Bun; modeled MongoDB data,
-              integrated third-party APIs, and used Redis caching for stronger API performance.
-            </p>
-          </article>
+          </li>
 
-          <article class="timeline-item reveal">
-            <div>
+          <li class="timeline-item reveal">
+            <div class="timeline-head">
               <h3>Afrab</h3>
-              <p>Backend Engineer - Jan 2024 to Jul 2026</p>
+              <p class="role">Backend Engineer &middot; e-commerce start-up</p>
+              <p class="when">
+                <span class="badge badge-part">Part-time contract</span>
+                Jan 2024 – Jul 2026
+              </p>
             </div>
-            <p>
-              Designed e-commerce APIs, product workflows, payment and logistics integrations, and
-              Supabase/PostgreSQL-backed features with Redis performance improvements.
-            </p>
-          </article>
+            <div class="timeline-body">
+              <p>
+                Led the full tech team across backend, frontend and mobile: set priorities, reviewed
+                code and owned delivery. Designed and built the e-commerce backend from scratch on
+                Node.js, TypeScript, Bun and Supabase/PostgreSQL.
+              </p>
+            </div>
+          </li>
 
-          <article class="timeline-item reveal">
-            <div>
+          <li class="timeline-item reveal">
+            <div class="timeline-head">
+              <h3>Bluedotbook</h3>
+              <p class="role">Backend Engineer</p>
+              <p class="when">
+                <span class="badge badge-part">Part-time contract</span>
+                Jan 2026 – Apr 2026
+              </p>
+            </div>
+            <div class="timeline-body">
+              <p>
+                Built Node.js/TypeScript/Bun services with MongoDB data models, third-party API
+                integrations and Redis caching on hot read paths.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-head">
               <h3>Clane Limited</h3>
-              <p>Software Developer Intern - Jan 2023 to Dec 2023</p>
+              <p class="role">Software Developer Intern</p>
+              <p class="when">
+                <span class="badge">Internship</span>
+                Jan 2023 – Dec 2023
+              </p>
             </div>
-            <p>
-              Built and enhanced application features in an Agile environment, joined code reviews,
-              and contributed to system stability and performance improvements.
-            </p>
-          </article>
+            <div class="timeline-body">
+              <p>Built application features with React and Java Spring Boot in an Agile team; took part in code reviews.</p>
+            </div>
+          </li>
 
-          <article class="timeline-item reveal">
-            <div>
-              <h3>Union Bank</h3>
-              <p>DevOps Engineering Intern - Dec 2022 to Jan 2023</p>
+          <li class="timeline-item reveal">
+            <div class="timeline-head">
+              <h3>Union Bank of Nigeria</h3>
+              <p class="role">DevOps Engineering Intern</p>
+              <p class="when">
+                <span class="badge">Internship</span>
+                Dec 2022 – Jan 2023
+              </p>
             </div>
-            <p>Supported CI/CD pipelines, infrastructure automation, monitoring, and deployment optimization.</p>
-          </article>
-        </div>
+            <div class="timeline-body">
+              <p>Supported CI/CD pipelines, infrastructure automation, monitoring and deployments.</p>
+            </div>
+          </li>
+        </ol>
       </section>
 
+      <!-- Stack -->
       <section id="stack" class="section stack-section" aria-labelledby="stack-title">
         <div class="section-heading">
-          <p class="eyebrow">Technical focus</p>
-          <h2 id="stack-title">A backend stack built for systems that need to stay observable.</h2>
+          <p class="eyebrow">Technical skills</p>
+          <h2 id="stack-title">A backend stack built to stay observable.</h2>
         </div>
 
         <div class="stack-layout">
-          <div class="stack-list" aria-label="Development strengths">
+          <dl class="stack-list">
             <div class="stack-row reveal">
-              <span class="stack-name">Backend engineering</span>
-              <span class="stack-detail">TypeScript, Node.js, Bun, PHP, JavaScript, REST, GraphQL</span>
+              <dt>Languages</dt>
+              <dd>TypeScript, JavaScript, Python, PHP, Java</dd>
             </div>
             <div class="stack-row reveal">
-              <span class="stack-name">Data and search</span>
-              <span class="stack-detail">MySQL, PostgreSQL, MongoDB, Supabase, Redis, Typesense, Elasticsearch, AMQP/RabbitMQ</span>
+              <dt>Backend</dt>
+              <dd>Node.js, Bun, NestJS, Express, Next.js, React, Django, Spring Boot, Magento, REST, GraphQL, microservices</dd>
             </div>
             <div class="stack-row reveal">
-              <span class="stack-name">DevOps and automation</span>
-              <span class="stack-detail">Docker, Kubernetes, Helm, GitLab CI/CD, Linux, PM2, Airflow, Selenium Grid</span>
+              <dt>Data, search, messaging</dt>
+              <dd>PostgreSQL, MySQL, MongoDB, Supabase, Redis, Typesense, Elasticsearch, RabbitMQ (AMQP)</dd>
             </div>
             <div class="stack-row reveal">
-              <span class="stack-name">Reliability</span>
-              <span class="stack-detail">Kibana, Fluentd, APM, alerting, metrics, log aggregation, production support</span>
+              <dt>Cloud</dt>
+              <dd>GCP, Azure, Huawei Cloud</dd>
             </div>
-          </div>
+            <div class="stack-row reveal">
+              <dt>DevOps and observability</dt>
+              <dd>Docker, Kubernetes, Helm, GitLab CI/CD, Linux, PM2, Airflow, Fluentd, Kibana, APM, alerting</dd>
+            </div>
+            <div class="stack-row reveal">
+              <dt>Testing and quality</dt>
+              <dd>Selenium Grid, automated regression testing, API testing, code review, AI coding-agent evaluation</dd>
+            </div>
+            <div class="stack-row reveal">
+              <dt>Integrations</dt>
+              <dd>SAP Ariba punchout (cXML), Paystack and other payment gateways, wallet reconciliation, logistics APIs, webhooks</dd>
+            </div>
+          </dl>
 
-          <div class="tool-cloud reveal" aria-label="Technology stack">
-            <span style="--accent: #0b7a75">Node.js</span>
-            <span style="--accent: #2267c7">TypeScript</span>
-            <span style="--accent: #0f766e">Bun</span>
-            <span style="--accent: #6f4dbf">PHP</span>
-            <span style="--accent: #2f855a">Redis</span>
-            <span style="--accent: #b7791f">Typesense</span>
-            <span style="--accent: #334155">Kubernetes</span>
-            <span style="--accent: #be123c">Elasticsearch</span>
-            <span style="--accent: #c2410c">AMQP / RabbitMQ</span>
-            <span style="--accent: #4b5563">Magento</span>
+          <div class="tag-sphere-wrap reveal">
+            <div class="tag-sphere" aria-hidden="true">
+              <span>Node.js</span>
+              <span>TypeScript</span>
+              <span>Bun</span>
+              <span>NestJS</span>
+              <span>PHP</span>
+              <span>Magento</span>
+              <span>Python</span>
+              <span>Java</span>
+              <span>Next.js</span>
+              <span>PostgreSQL</span>
+              <span>MySQL</span>
+              <span>MongoDB</span>
+              <span>Redis</span>
+              <span>Typesense</span>
+              <span>Elasticsearch</span>
+              <span>RabbitMQ</span>
+              <span>Kubernetes</span>
+              <span>Helm</span>
+              <span>Docker</span>
+              <span>GitLab CI</span>
+              <span>Airflow</span>
+              <span>Fluentd</span>
+              <span>Kibana</span>
+              <span>GCP</span>
+              <span>Azure</span>
+              <span>Huawei Cloud</span>
+              <span>SAP Ariba</span>
+              <span>cXML</span>
+              <span>GraphQL</span>
+              <span>Supabase</span>
+            </div>
+            <p class="sphere-hint">Drag to spin</p>
           </div>
         </div>
       </section>
 
+      <!-- Credentials -->
       <section id="credentials" class="section credentials-section" aria-labelledby="credentials-title">
         <div class="section-heading">
           <p class="eyebrow">Education and certifications</p>
-          <h2 id="credentials-title">Education and professional certifications.</h2>
+          <h2 id="credentials-title">Education and certifications.</h2>
         </div>
         <div class="credentials-grid">
           <div class="credential-group reveal">
             <h3>Education</h3>
-            <p>B.Sc. Computer Science</p>
-            <span>Babcock University, Nigeria &middot; 2024</span>
+            <p>B.Sc. (Hons) Computer Science</p>
+            <span>Babcock University, Ilisan-Remo &middot; 2020 – 2024</span>
+            <ul>
+              <li>Second Class Upper, CGPA 3.70/5.00 (3.97 over the final two years)</li>
+              <li>Final-year project: AI medical assistant chatbot (Django + OpenAI LLM), team of three</li>
+              <li>NYSC completed</li>
+            </ul>
           </div>
           <div class="credential-group reveal">
             <h3>Certifications</h3>
             <ul>
-              <li>Oracle Java SE 8 (OCA &amp; OCP)</li>
+              <li>Oracle Certified Java SE 8 Programmer (OCA and OCP)</li>
               <li>Oracle Database 12c</li>
               <li>CompTIA A+</li>
               <li>Kubernetes Hands-On</li>
+              <li>Complete Python Developer Bootcamp</li>
             </ul>
           </div>
         </div>
       </section>
 
+      <!-- About -->
       <section id="about" class="section about-section" aria-labelledby="about-title">
         <div class="about-copy reveal">
           <p class="eyebrow">About</p>
-          <h2 id="about-title">Search, commerce, and backend systems built for real production load.</h2>
+          <h2 id="about-title">Search, commerce and backend systems under real load.</h2>
           <p>
-            I am a backend engineer specialising in search relevance and high-traffic e-commerce
-            systems. My work spans TypeScript, Node.js, Bun, and PHP across REST and GraphQL
-            microservices, with hands-on experience in Kubernetes, CI/CD, Typesense, Elasticsearch,
-            and Redis.
+            I'm a backend engineer with 3+ years of software development experience. My work spans
+            TypeScript, Node.js, Bun and PHP across REST and GraphQL services, with hands-on
+            Kubernetes, CI/CD, Typesense, Elasticsearch and Redis.
           </p>
           <p>
-            At Konga, I owned search and shared platform services used across 15+ backend systems.
-            I rebuilt marketplace search in-house on Typesense, saving approximately $77,000 per
-            year, and delivered search analytics, B2B catalogue isolation, wallet flows,
-            authentication hardening, observability, and release automation.
+            At Konga I was the sole backend developer for the Konga.com storefront, the main
+            contributor to search, and owner of shared platform services used by 15 backend systems.
+            I led the Konga x Lafarge SAP Ariba punchout team, rebuilt search in-house and built the
+            group's log platform.
           </p>
           <p>
-            I currently evaluate AI coding agents on real open-source codebases, creating benchmark
-            tasks and reference tests and assessing correctness, regression risk, and architectural
-            fit. Earlier, I built backend services at Bluedotbook and Afrab. I am based in Lagos and
-            open to relocation.
+            Alongside Konga I took part-time contract work: leading the tech team at Afrab and
+            building services at Bluedotbook. I now evaluate frontier AI coding agents at Outlier.
+            I'm based in Lagos and open to relocation.
           </p>
         </div>
         <div class="principles reveal" aria-label="Working principles">
           <div>
             <span>01</span>
-            <strong>System design</strong>
-            <p>Backend architecture, distributed systems, microservices, and clean API boundaries.</p>
+            <strong>Own it end to end</strong>
+            <p>API design, data modelling, CI/CD, deployment, and the on-call that follows.</p>
           </div>
           <div>
             <span>02</span>
-            <strong>Performance</strong>
-            <p>RESTful APIs, integrations, caching, optimization, and production-grade reliability.</p>
+            <strong>Make it observable</strong>
+            <p>Logs, metrics, APM and alerts in place before a customer reports the problem.</p>
           </div>
           <div>
             <span>03</span>
-            <strong>Operations</strong>
-            <p>Observability, logging, monitoring, DevOps, cloud-native apps, and AI infrastructure.</p>
+            <strong>Lead through review</strong>
+            <p>Code review, merges and escalations handled so the whole team ships with confidence.</p>
           </div>
         </div>
       </section>
 
+      <!-- Contact -->
       <section id="contact" class="contact-section reveal" aria-labelledby="contact-title">
         <p class="eyebrow">Contact</p>
-        <h2 id="contact-title">Let's build something clear, useful, and durable.</h2>
+        <h2 id="contact-title">Let's build something clear, useful and durable.</h2>
         <p>
-          I am open to backend, platform, automation, and product engineering conversations where
-          reliability and clean execution matter.
+          Open to backend, platform and integration roles where reliability and clean execution
+          matter.
         </p>
         <div class="contact-actions">
-          <a class="button button-primary" href="mailto:efeerigbe@yahoo.com">Email</a>
+          <a class="button button-primary" href="mailto:efeerigbe@yahoo.com">Email me</a>
           <a class="button button-secondary" href="https://wa.me/2348098585846">WhatsApp</a>
           <a class="button button-secondary" href="https://linkedin.com/in/david-erigbe-093b4223b">LinkedIn</a>
+          <a class="button button-secondary" href="assets/David_Efe_Erigbe_CV.pdf" download>Download CV</a>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <span>&copy; <span id="year"></span> David Erigbe</span>
-      <a href="#top">Back to top</a>
+      <span>&copy; <span id="year"></span> David Efe Erigbe</span>
+      <a href="#top">Back to top &uarr;</a>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=7"></script>
   </body>
 </html>
